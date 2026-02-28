@@ -1,0 +1,8 @@
+{
+  "name": "银龄智联",
+  "description": "面向中老年群体的移动端 App",
+  "requestFramePermissions": [
+    "geolocation",
+    "accelerometer"
+  ]
+}
